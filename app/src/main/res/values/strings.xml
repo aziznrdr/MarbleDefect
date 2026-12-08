@@ -1,3 +1,12 @@
 <resources>
     <string name="app_name">MarbleDefect</string>
+
+    <string name="home_title">Mermer Kusur Analizi</string>
+    <string name="home_subtitle">Mermer plakanın fotoğrafını çek, kusurları tespit edelim.</string>
+    <string name="btn_new_analysis">Yeni Analiz</string>
+    <string name="btn_history">Geçmiş Analizler</string>
+
+    <string name="camera_placeholder">Kamera ekranı (yakında)</string>
+    <string name="result_placeholder">Sonuç ekranı (yakında)</string>
+    <string name="history_placeholder">Geçmiş ekranı (yakında)</string>
 </resources>
