@@ -6,7 +6,22 @@
     <string name="btn_new_analysis">Yeni Analiz</string>
     <string name="btn_history">Geçmiş Analizler</string>
 
-    <string name="camera_placeholder">Kamera ekranı (yakında)</string>
-    <string name="result_placeholder">Sonuç ekranı (yakında)</string>
-    <string name="history_placeholder">Geçmiş ekranı (yakında)</string>
+    <string name="btn_capture">Fotoğraf Çek</string>
+    <string name="btn_gallery">Galeri</string>
+    <string name="camera_permission_denied">Kamera izni verilmedi. Galeriden fotoğraf seçebilirsin.</string>
+    <string name="photo_error">Fotoğraf kaydedilemedi, tekrar dene.</string>
+
+    <string name="result_placeholder">Fotoğraf bulunamadı</string>
+    <string name="result_analyzing">Analiz ediliyor…</string>
+    <string name="result_defect">Kusur türü: %1$s</string>
+    <string name="result_confidence">Güven: %%%2$d</string>
+    <string name="result_grade">Kalite sınıfı: %1$s</string>
+    <string name="btn_back_home">Ana Sayfaya Dön</string>
+
+    <string name="history_empty">Henüz analiz yok.</string>
+    <string name="history_item_subtitle">Güven %%%1$d · Sınıf %2$s · %3$s</string>
+    <string name="history_delete_title">Kayıt silinsin mi?</string>
+    <string name="history_delete_message">Bu analiz geçmişten kaldırılacak.</string>
+    <string name="history_delete_confirm">Sil</string>
+    <string name="history_delete_cancel">Vazgeç</string>
 </resources>
