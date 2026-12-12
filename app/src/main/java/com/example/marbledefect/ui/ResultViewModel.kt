@@ -7,9 +7,8 @@ import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.viewModelScope
 import com.example.marbledefect.data.Analysis
 import com.example.marbledefect.data.AppDatabase
-import com.example.marbledefect.ml.DefectClassifier
 import com.example.marbledefect.ml.DefectResult
-import com.example.marbledefect.ml.MockDefectClassifier
+import com.example.marbledefect.ml.TFLiteDefectClassifier
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -17,7 +16,7 @@ import kotlinx.coroutines.withContext
 class ResultViewModel(app: Application) : AndroidViewModel(app) {
 
     private val dao = AppDatabase.getInstance(app).analysisDao()
-    private val classifier: DefectClassifier = MockDefectClassifier()
+    private val classifier by lazy { TFLiteDefectClassifier(app) }
 
     private val _result = MutableLiveData<DefectResult>()
     val result: LiveData<DefectResult> = _result
@@ -40,5 +39,10 @@ class ResultViewModel(app: Application) : AndroidViewModel(app) {
             )
             _result.value = r
         }
+    }
+
+    override fun onCleared() {
+        classifier.close()
+        super.onCleared()
     }
 }

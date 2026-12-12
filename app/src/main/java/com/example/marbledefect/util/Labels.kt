@@ -9,3 +9,9 @@ fun defectDisplayName(type: String): String = when (type) {
     "renk_farki" -> "Renk farkı"
     else -> type
 }
+
+fun gradeFor(type: String): String = when (type) {
+    "saglam" -> "A"
+    "leke", "oyuk", "renk_farki" -> "B"
+    else -> "C"
+}
